@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=SSH Tunnel Tray
+Comment=Open saved SSH tunnels from your GNOME tray
+Exec=__APP_EXEC__
+Icon=__APP_ICON__
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true
